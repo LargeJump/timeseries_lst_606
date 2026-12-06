@@ -5,7 +5,8 @@
 
 The following python files can be run in order.
 
-> Note: This requires downloading LST geoTIFF data from google earth engine or USGS Earth Explorer. Collection of 30 LST datasets can be multiple GB in size
+> Note: This requires downloading LST geoTIFF data from google earth engine or USGS Earth Explorer for the city of Vancouver. Collection of 30 LST datasets can be multiple GB in size.
+> Data is also available at: [repo](https://1sfu-my.sharepoint.com/:f:/g/personal/ges7_sfu_ca/IgCXOtiVmFXXTLx7a0ryC6zZAehdlmoKAISjgQNFTlKCtNM?e=WCuSuD)  and must be placed in a /data folder within root directory.
 
 1. Run calculations
 2. analysis pre process in helper scripts to compute all data needed 
