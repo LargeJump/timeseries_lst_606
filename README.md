@@ -1,4 +1,6 @@
-﻿This requires ArcGIS pro's arcpy module which can only be used with an active ESRI license. 
+# Pre requisites
+
+Code **requires** ArcGIS pro's arcpy module which can only be used with an active ESRI license. Additionally a /data folder must be created with downloaded land surface temperature (LST) data. 
 
  
 # Running analysis
