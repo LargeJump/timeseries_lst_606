@@ -5,6 +5,8 @@ Code **requires** ArcGIS pro's arcpy module which can only be used with an activ
  
 # Running analysis
 
+Running the following files will average multi temporal LST data into 3 decade averages. This will then be used to calculate a Getis Ord Gi* statistic for 3 decade averages and generate analysis graphs for interpretation. 
+
 The following python files can be run in order.
 
 > Note: This requires downloading LST geoTIFF data from google earth engine or USGS Earth Explorer for the city of Vancouver. Collection of 30 LST datasets can be multiple GB in size.
